@@ -1,0 +1,58 @@
+
+.container {
+  padding: 40px;
+  max-width: 1100px;
+  margin: auto;
+  font-family: Arial, sans-serif;
+}
+
+.container h1 {
+  text-align: center;
+  margin-bottom: 35px;
+  color: #181616;
+}
+
+.student-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.student-card {
+  background-color: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+  border: 1px solid #eee;
+}
+
+.student-card h2 {
+  margin-top: 0;
+  color: #2563eb;
+}
+
+.student-card p {
+  color: #555;
+  margin: 10px 0;
+}
+
+.details-btn {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.details-btn:hover {
+  background-color: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+.details-btn:active {
+  transform: scale(0.97);
+}
